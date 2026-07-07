@@ -1,0 +1,13 @@
+INVOICE
+Supplier
+Acme Office Supplies
+Invoice Number
+INV-2026-1007
+Invoice Date
+2026-07-15
+Subtotal
+$125.50
+Tax
+$10.04
+Total
+$135.54
