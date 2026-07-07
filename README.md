@@ -1,12 +1,12 @@
 # PDF Invoice Extractor
 
-A Python automation tool that extracts key information from PDF invoices and exports the data into structured CSV or Excel files.
+A Python automation tool that extracts key information from PDF invoices and exports the data into structured CSV files.
 
 ## Overview
 
 Businesses often receive invoices in PDF format that require manual data entry before they can be analyzed or imported into accounting software. This project automates that process by extracting important invoice fields and organizing them into structured spreadsheet formats.
 
-This project is designed as a practical Python automation tool for document processing, data extraction, and business workflow automation.
+This project is designed as a practical Python automation tool for document processing, data extraction, and business workflow automation. It was built as part of a growing portfolio of Python business automation tools.
 
 ## Features
 
@@ -15,7 +15,7 @@ Current Features
 * Read PDF invoice files
 * Extract text from digital PDF documents
 * Export extracted information to CSV
-* Export extracted information to Excel (.xlsx)
+* Identify common invoice fields
 
 Planned Features
 
@@ -31,13 +31,13 @@ Planned Features
 * Better support for multiple invoice layouts
 * Improved error handling
 * OCR support for scanned invoices (future version)
+* Export extracted information to Excel (.xlsx)
 
 ## Technologies Used
 
-* Python
-* Pandas
-* pdfplumber
-* OpenPyXL
+- Python
+- PyMuPDF
+- Pandas
 
 ## Project Structure
 
@@ -47,8 +47,8 @@ pdf-invoice-extractor/
 ├── sample_invoices/
 │   └── sample_invoice.pdf
 ├── output/
-│   ├── extracted_data.csv
-│   └── extracted_data.xlsx
+│   ├── <invoice_name>.csv
+│   └── <invoice_name>.txt
 ├── README.md
 └── requirements.txt
 ```
@@ -71,7 +71,7 @@ python extractor.py
 ```
 
 3. The program extracts supported invoice fields.
-4. The results are exported to the `output` folder as either CSV or Excel.
+4. The results are exported to the `output` folder as a CSV file.
 
 ## Example Output
 
